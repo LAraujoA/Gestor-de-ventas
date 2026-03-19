@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Marge+One&display=swap');
+@import "tailwindcss";
+
+:root {
+  background-color: #1D1D1D;
+  color: white;
+}
+
+body {
+  margin: 0;
+  font-family: 'Marge One', sans-serif;
+}
